@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV Nahdia Fitri</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Roboto', sans-serif;
+      margin: 0;
+      background: #f0f2f5;
+      color: #333;
+    }
+
+    header {
+      background: #4B7BEC;
+      color: white;
+      padding: 30px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2em;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 20px auto;
+      padding: 0 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 12px;
+      margin-bottom: 20px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+
+    .card h2 {
+      border-bottom: 3px solid #4B7BEC;
+      padding-bottom: 5px;
+    }
+
+    .projects {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    .projects .project {
+      background: #f9f9f9;
+      border-radius: 10px;
+      padding: 15px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .project-symbol {
+      font-size: 2.5em;
+    }
+
+    /* CSS untuk Skill Interaktif */
+    .skills li {
+      cursor: pointer;
+      padding: 8px 12px;
+      margin: 5px 0;
+      border-radius: 8px;
+      transition: background 0.3s;
+    }
+
+    .skills li.selected {
+      background-color: #4B7BEC;
+      color: white;
+    }
+
+    @media (max-width: 600px) {
+      .projects .project {
+        flex-direction: row;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Nahdia Fitri</h1>
+    <p>Email: nahdia@email.com | Telp: 00000</a></p>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Biodata</h2>
+      <ul>
+        <li>🎂 Tempat, Tanggal lahir:jakarta 12 oktober</li>
+        <li>🎓 Pendidikan: ignatius global school </li>
+        <li>🏠 Alamat: palembng</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Pendidikan</h2>
+      <ul>
+        <li>🏫 SMA IGS (2020-2023)</li>
+        
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Skill</h2>
+      <ul class="skills">
+        <li onclick="toggleSkill(this)">💻 HTML</li>
+        <li onclick="toggleSkill(this)">🎨 CSS</li>
+        <li onclick="toggleSkill(this)">⚡ JavaScript</li>
+        <li onclick="toggleSkill(this)">🐍 Python (Flask, SQLite/MySQL)</li>
+        <li onclick="toggleSkill(this)">🧰 Git & GitHub</li>
+        <li onclick="toggleSkill(this)">🖌 Desain UI/UX dasar</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Pengalaman & Proyek</h2>
+      <div class="projects">
+        <div class="project">
+          <div class="project-symbol">🌱</div>
+          <div>
+            <h3>Smart Garden</h3>
+            <p>Monitoring suhu & kelembaban otomatis</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2025 Nahdia Fitri. All rights reserved.
+  </footer>
+
+  <script>
+    function toggleSkill(element) {
+      element.classList.toggle("selected");
+    }
+  </script>
+
+</body>
+</html>
